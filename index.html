@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maddalena Giletta</title>
+  <meta name="description" content="Maddalena Giletta is a master's student in artificial intelligence at Universitat Pompeu Fabra, Barcelona. She works on natural language processing, LLM interpretability and agentic AI.">
+  <meta property="og:title" content="Maddalena Giletta">
+  <meta property="og:description" content="Maddalena Giletta is a master's student in artificial intelligence at Universitat Pompeu Fabra, Barcelona. She works on natural language processing, LLM interpretability and agentic AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://maddalena-giletta.github.io/assets/maddalena-giletta.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/mode.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="mode" type="button" hidden>Use light background</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap hero" id="about">
+      <div>
+        <h1>Maddalena Giletta</h1>
+        <p class="lead">Exploring how language models learn, reason and represent knowledge.</p>
+        <p class="topics">Natural language processing, LLM interpretability, agentic AI</p>
+        <p>I am a second-year Erasmus Mundus Joint Master's student in Artificial Intelligence (EMAI) at Universitat Pompeu Fabra in Barcelona, following a semester at the University of Ljubljana.</p>
+        <p>My background combines applied AI engineering with research in natural language processing, with a particular focus on large language models and their applications.</p>
+      </div>
+
+      <div class="portrait">
+        <img src="assets/maddalena-giletta.jpg" width="640" height="800" alt="Maddalena Giletta smiling outdoors, with dark hair and black glasses">
+      </div>
+    </div>
+
+    <section id="research" aria-labelledby="h-research">
+      <div class="wrap">
+        <h2 id="h-research">Research interests</h2>
+        <div class="interests">
+          <p>I am interested in how language models acquire, represent and use knowledge, and in how their internal mechanisms influence language understanding and reasoning.</p>
+          <p>I am also interested in how retrieval-augmented generation and multi-agent architectures can extend what language models do, with particular attention to interpretability, evaluation and reliability.</p>
+          <ul class="tags" aria-label="Topics">
+            <li>LLM interpretability</li>
+            <li>Attention mechanisms</li>
+            <li>Lexical semantics</li>
+            <li>Multilingual NLP</li>
+            <li>Multi-agent systems</li>
+            <li>Retrieval-augmented generation</li>
+            <li>LLM evaluation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="h-experience">
+      <div class="wrap">
+        <h2 id="h-experience">Experience</h2>
+        <ol class="time">
+          <li>
+            <h3>Research intern, Natural Language Processing Research Group (TALN)</h3>
+            <p class="soft">Universitat Pompeu Fabra, Barcelona, Spain. November 2026 to present</p>
+            <p>Investigating the semantic knowledge encoded in large language models through probing experiments on Italian emotion nouns and their collocational patterns.</p>
+            <p>The research involves linguistic dataset construction, analysis of contextual representations, and evaluation of semantic feature encoding in Transformer-based language models.</p>
+          </li>
+          <li>
+            <h3>Junior AI developer, Industry X</h3>
+            <p class="soft">Accenture, Turin, Italy. February to August 2025</p>
+            <p>Contributed to the design and development of generative AI solutions for enterprise clients, with a focus on LLM-based multi-agent architectures and retrieval-augmented generation.</p>
+            <p>Worked on agent orchestration, external knowledge integration and LLM application development with LangChain, LangGraph and Langfuse.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="h-projects">
+      <div class="wrap">
+        <h2 id="h-projects">Selected projects</h2>
+        <div class="stack">
+          <article class="project" id="eugene">
+            <div>
+              <h3>Eugene: biomedical RAG system</h3>
+              <p class="soft">February to May 2026</p>
+            </div>
+            <div>
+              <p>Retrieval-augmented question answering over 14,688 scientific publications, with hybrid retrieval, source attribution by PubMed ID and an evaluation of four open LLMs.</p>
+              <p class="soft">Python, FAISS, BM25, Hugging Face Transformers, RAGAS, SLURM, Singularity</p>
+              <div class="more">
+                <a class="ghost" href="projects/eugene.html" aria-label="View project: Eugene: biomedical RAG system">View project</a>
+                <a class="ghost" href="https://github.com/UL-FRI-NLP-Course/ul-fri-nlp-course-project-2025-2026-the_nlpeers" aria-label="GitHub: Eugene: biomedical RAG system">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="underwriting-assistant">
+            <div>
+              <h3>Generative AI for insurance underwriting</h3>
+              <p class="soft">February to May 2026</p>
+            </div>
+            <div>
+              <p>LLM-based underwriting assistant that combines structured data, semantic search and document-grounded generation in Snowflake.</p>
+              <p class="soft">Python, SQL, Snowflake Cortex, Cortex Search, Cortex Analyst, Mistral-large2, Streamlit</p>
+              <div class="more">
+                <a class="ghost" href="projects/underwriting-assistant.html" aria-label="View project: Generative AI for insurance underwriting">View project</a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="breast-cancer-network">
+            <div>
+              <h3>Identifying bottleneck genes in breast cancer networks</h3>
+              <p class="soft">February to May 2026</p>
+            </div>
+            <div>
+              <p>Graph-based analysis of a protein interaction network with 16,201 proteins. Centrality measures and community detection identify candidate bottleneck genes that are not known cancer drivers.</p>
+              <p class="soft">Python, NetworkX, Pandas, NumPy, node2vec, SLURM</p>
+              <div class="more">
+                <a class="ghost" href="projects/breast-cancer-network.html" aria-label="View project: Identifying bottleneck genes in breast cancer networks">View project</a>
+                <a class="ghost" href="https://github.com/SubicovGitHub/Cancer-bottleneck-genes" aria-label="GitHub: Identifying bottleneck genes in breast cancer networks">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="inventory-reinforcement-learning">
+            <div>
+              <h3>Deep reinforcement learning for inventory optimization</h3>
+              <p class="soft">September to December 2025</p>
+            </div>
+            <div>
+              <p>Comparison of two reinforcement learning algorithms, PPO and SAC, for inventory management under stochastic demand and delayed replenishment.</p>
+              <p class="soft">Python, Gymnasium, Stable-Baselines3, Pandas, NumPy</p>
+              <div class="more">
+                <a class="ghost" href="projects/inventory-reinforcement-learning.html" aria-label="View project: Deep reinforcement learning for inventory optimization">View project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="h-education">
+      <div class="wrap">
+        <h2 id="h-education">Education</h2>
+        <ol class="time">
+          <li>
+            <h3>Erasmus Mundus Joint Master in Artificial Intelligence (EMAI)</h3>
+            <p class="soft">Universitat Pompeu Fabra and University of Ljubljana. 2025 to 2027 (expected)</p>
+            <p>International joint programme in artificial intelligence. My focus is natural language processing, machine learning and large language models.</p>
+            <p>Academic mobility: Barcelona, Spain, and Ljubljana, Slovenia.</p>
+          </li>
+          <li>
+            <h3>Bachelor's degree in Social Innovation, Communication and New Technologies (ICT)</h3>
+            <p class="soft">University of Turin. 2022 to 2025</p>
+            <p>Thesis: "Enhancing Efficiency and Quality in Software Development through Generative AI and Multi-Agent Architectures".</p>
+            <p>Comparative study of single-model and multi-agent LLM architectures for software engineering tasks: test case generation, analysis of past tickets and document-based question answering. The work involved hierarchical agent orchestration with LangGraph and retrieval-augmented generation.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="h-skills">
+      <div class="wrap">
+        <h2 id="h-skills">Skills</h2>
+        <dl class="skills">
+          <div><dt>Programming</dt><dd>Python, SQL</dd></div>
+          <div><dt>Machine learning and deep learning</dt><dd>PyTorch, Scikit-learn, XGBoost, Stable-Baselines3</dd></div>
+          <div><dt>NLP and generative AI</dt><dd>Hugging Face Transformers, LangChain, LangGraph, Langfuse, RAGAS</dd></div>
+          <div><dt>Information retrieval</dt><dd>FAISS, BM25</dd></div>
+          <div><dt>Data engineering and analytics</dt><dd>Dask, DuckDB, Kafka, Snowflake, Pandas, NumPy</dd></div>
+          <div><dt>Research and high-performance computing</dt><dd>SLURM, Singularity, NetworkX, LaTeX, Git</dd></div>
+          <div><dt>Languages</dt><dd>Italian (native), English (B2), Spanish (A2)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="cv" aria-labelledby="h-cv">
+      <div class="wrap">
+        <h2 id="h-cv">CV</h2>
+        <div>
+          <div class="actions">
+            <a class="button" href="assets/maddalena-giletta-cv.pdf" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <h2 id="h-contact">Contact</h2>
+        <ul class="contact">
+          <li><span class="soft">Email</span> <a href="mailto:gilettamaddalena@gmail.com">gilettamaddalena@gmail.com</a></li>
+          <li><span class="soft">GitHub</span> <a href="https://github.com/maddalena-giletta">github.com/maddalena-giletta</a></li>
+          <li><span class="soft">LinkedIn</span> <a href="https://www.linkedin.com/in/maddalena-giletta">linkedin.com/in/maddalena-giletta</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Maddalena Giletta, 2026</div>
+  </footer>
+</body>
+</html>

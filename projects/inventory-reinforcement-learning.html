@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep reinforcement learning for inventory optimization | Maddalena Giletta</title>
+  <meta name="description" content="Comparison of two reinforcement learning algorithms, PPO and SAC, for inventory management under stochastic demand and delayed replenishment.">
+  <meta property="og:title" content="Deep reinforcement learning for inventory optimization | Maddalena Giletta">
+  <meta property="og:description" content="Comparison of two reinforcement learning algorithms, PPO and SAC, for inventory management under stochastic demand and delayed replenishment.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://maddalena-giletta.github.io/assets/maddalena-giletta.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/mode.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#research">Research</a></li>
+        <li><a href="../index.html#experience">Experience</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#cv">CV</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="mode" type="button" hidden>Use light background</button>
+  </header>
+
+  <main id="main" class="wrap case" tabindex="-1">
+    <a class="back" href="../index.html#inventory-reinforcement-learning" aria-label="Back to projects" title="Back to projects"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></a>
+    <h1>Deep reinforcement learning for inventory optimization</h1>
+    <p class="soft">September to December 2025. Group project.</p>
+    <p class="lead">Comparison of two reinforcement learning algorithms, PPO and SAC, for inventory management under stochastic demand and delayed replenishment.</p>
+
+    <h2>The question</h2>
+    <p>A shop that orders too little loses sales, and one that orders too much pays for storage. Demand is uncertain and deliveries take time. Can an agent learn a better ordering policy than a traditional rule?</p>
+
+    <h2>What we did</h2>
+    <ul>
+      <li>We described the problem as a Markov decision process and wrote a simulation environment with continuous orders, random demand and delayed deliveries.</li>
+      <li>We trained two agents, PPO and SAC, and compared them with a traditional inventory rule tuned by Monte Carlo simulation.</li>
+    </ul>
+
+    <h2>Results</h2>
+    <p>We compared profit, service level and average stock. SAC reached the best overall balance of the three.</p>
+
+    <h2>Tools</h2>
+    <p>Python, Gymnasium, Stable-Baselines3, Pandas, NumPy</p>
+
+    <p class="next">Next project: <a href="eugene.html">Eugene: biomedical RAG system</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">Maddalena Giletta, 2026</div>
+  </footer>
+</body>
+</html>

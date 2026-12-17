@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identifying bottleneck genes in breast cancer networks | Maddalena Giletta</title>
+  <meta name="description" content="Graph-based analysis of a protein interaction network with 16,201 proteins. Centrality measures and community detection identify candidate bottleneck genes that are not known cancer drivers.">
+  <meta property="og:title" content="Identifying bottleneck genes in breast cancer networks | Maddalena Giletta">
+  <meta property="og:description" content="Graph-based analysis of a protein interaction network with 16,201 proteins. Centrality measures and community detection identify candidate bottleneck genes that are not known cancer drivers.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://maddalena-giletta.github.io/assets/maddalena-giletta.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/mode.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#research">Research</a></li>
+        <li><a href="../index.html#experience">Experience</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#cv">CV</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="mode" type="button" hidden>Use light background</button>
+  </header>
+
+  <main id="main" class="wrap case" tabindex="-1">
+    <a class="back" href="../index.html#breast-cancer-network" aria-label="Back to projects" title="Back to projects"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></a>
+    <h1>Identifying bottleneck genes in breast cancer networks</h1>
+    <p class="soft">February to May 2026. Group project for the Network Analysis course, University of Ljubljana.</p>
+    <p class="lead">Graph-based analysis of a protein interaction network with 16,201 proteins. Centrality measures and community detection identify candidate bottleneck genes that are not known cancer drivers.</p>
+    <div class="actions"><a class="button" href="https://github.com/SubicovGitHub/Cancer-bottleneck-genes">Code on GitHub</a></div>
+
+    <h2>The question</h2>
+    <p>Cancer research often starts from driver genes, the genes whose mutations push a tumour to grow. We looked at the genes around them. Can a gene with few connections, and no known driver role, hold two functional groups of the network together?</p>
+
+    <h2>What we did</h2>
+    <ul>
+      <li>We built a protein interaction network from STRING data and marked 113 driver genes from IntOGen. It has 16,201 proteins and 236,930 interactions.</li>
+      <li>We detected communities and ranked non-driver genes by betweenness centrality and bridging centrality.</li>
+      <li>We compared the scores with 100 randomized networks that keep each protein's number of connections.</li>
+      <li>We checked the candidates with GO enrichment, survival analysis and DepMap CRISPR dependency data.</li>
+    </ul>
+
+    <h2>Results</h2>
+    <p>Out of 15,770 non-driver genes, 289 were betweenness bottlenecks between communities and 1,468 were bridging bottlenecks between communities. We studied three candidates in detail: SHB, SYNJ2BP and CHST15. SHB links a community of cell structure genes to one of growth signalling genes, and reaches the drivers EGFR, ERBB2 and PIK3R1 in two steps.</p>
+    <p>These are computational results. Whether the candidates work as drug targets has to be tested in the laboratory.</p>
+
+    <h2>Tools</h2>
+    <p>Python, NetworkX, Pandas, NumPy, node2vec, SLURM</p>
+
+    <p class="next">Next project: <a href="inventory-reinforcement-learning.html">Deep reinforcement learning for inventory optimization</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">Maddalena Giletta, 2026</div>
+  </footer>
+</body>
+</html>
